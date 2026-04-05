@@ -216,7 +216,7 @@ h2 {
 }
 
 .cell {
-  --cell-size: min(90px, calc((100vh - 160px) / 8.3));
+  --cell-size: min(90px, calc((100vh - 160px) / 8.3), calc((100vw - 58px) / 8));
   width: var(--cell-size);
   height: var(--cell-size);
   background: #16213e;
@@ -537,11 +537,6 @@ h2 {
 }
 
 @media (max-width: 800px) {
-  .cell {
-    width: 56px;
-    height: 56px;
-    font-size: 1.3rem;
-  }
   .tray-piece {
     width: 48px;
     height: 48px;
@@ -549,5 +544,19 @@ h2 {
   }
   .share-link input {
     width: 220px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 12px;
+  }
+  .tray-piece {
+    width: 40px;
+    height: 40px;
+    font-size: 1rem;
+  }
+  .share-link input, .join-row input {
+    width: 180px;
   }
 }
